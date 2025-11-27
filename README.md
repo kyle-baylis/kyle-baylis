@@ -1,33 +1,33 @@
-<h1> Kyle Baylis's portfolio <br/><a </a></h1>
+# Hi, I'm Kyle 👋
 
-<h2> Hi, I’m Kyle — an IT professional with three years of experience, currently transitioning into cloud technologies. I recently completed the Microsoft AZ-900 certification and am now working towards the AZ-104 to deepen my Azure knowledg.:</h2>
+I'm an IT professional with three years of experience, currently transitioning into cloud technologies.  
+I recently completed the **Microsoft AZ-900** certification and am now preparing for the **AZ-104** to further strengthen my Azure skills.
 
-<h3> I have recently </h3>
-- Project Placeholder
+This portfolio showcases the projects, labs, and learning paths I'm building as I grow in the cloud space.
 
+---
 
+## 🔗 Connect With Me
 
+- **LinkedIn:** [Kyle Baylis - Linkedin](https://www.linkedin.com/in/kyle-baylis-992b62278/)
+- **Email:** kyle.baylis1@outlook.com
 
+---
 
+## 📂 Projects & Labs
 
+- **Azure Labs** — Hands-on experiments with networking, storage, IAM, and more  
+- **Automation Scripts** — PowerShell & CLI workflows  
+- **Cloud Learning Notes** — Summaries, diagrams, and key concepts  
+Placeholder text
 
+---
 
+## 📜 Certifications
 
+- **AZ-900: Microsoft Azure Fundamentals**  
+- **AZ-104: Microsoft Azure Administrator** *(in progress)*
 
+---
 
-<img align="left" alt="Kyle Baylis | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" /> My Linkedin : https://www.linkedin.com/in/kyle-baylis-992b62278/
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thanks for visiting my portfolio! Feel free to reach out or follow my progress.
