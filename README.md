@@ -1,7 +1,7 @@
 # Hi, I'm Kyle 👋
 
-I'm an IT professional with three years of experience, currently transitioning into cloud technologies.  
-I recently completed the **Microsoft AZ-900** certification and am now preparing for the **AZ-104** to further strengthen my Azure skills.
+I'm an IT professional with five years of experience, currently transitioning into cloud technologies.  
+I recently completed the **Microsoft AZ-900** certification and am now preparing for the **AZ-104** and **SC-300** to further strengthen my Azure skills.
 
 This portfolio showcases the projects, labs, and learning paths I'm building as I grow in the cloud space.
 
