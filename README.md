@@ -26,7 +26,7 @@ Placeholder text
 ## 📜 Certifications
 
 - **AZ-900: Microsoft Azure Fundamentals**  
-- **AZ-104: Microsoft Azure Administrator** *(in progress)*
+- **SC-300: Microsoft Azure Administrator** *(in progress)*
 
 ---
 
